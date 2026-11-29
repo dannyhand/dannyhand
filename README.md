@@ -1,16 +1,19 @@
-## Hi there 👋
+## Danny Hand
 
-<!--
-**dannyhand/dannyhand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[dannyhand.us](https://dannyhand.us) / [moist.biz](https://moist.biz)
 
-Here are some ideas to get you started:
+## Projects on GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
+- [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
+- [Slay the Spire Android Save Editor](https://github.com/dannyhand/slaythespire-android-saveeditor) - (web) Read, edit, and export all in your browser
+- [Cable Loss Calculator](https://github.com/dannyhand/cablelosscalculator) - (web/Android)
+  - Calculator for coaxial cable insertion loss
+  - vp value table with a cable cut length calculator
+  - Table of measurements for Heliax connector prep, with diagrams
+- [sysdash](https://github.com/dannyhand/sysdash) - (Apache2) Live stat monitor for Linux servers (with disk block map)
+- [Your Time is Worth](https://github.com/dannyhand/yourtimeisworth) - (web/Android) Calculator: The time cost of your purchase
+- [Rain (demo)](https://github.com/dannyhand/rain) - (web) Simple geometry in a 2d canvas
+- [DJ Horn (demo)](https://github.com/dannyhand/djhorn) - (web/Android) Bwamp bwamp
+
+Contact me: github@moist.biz
