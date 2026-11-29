@@ -2,7 +2,7 @@
 
 [dannyhand.us](https://dannyhand.us) / [moist.biz](https://moist.biz)
 
-## Projects on GitHub
+### Projects on GitHub
 
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
