@@ -15,5 +15,6 @@
 - [Your Time is Worth](https://github.com/dannyhand/yourtimeisworth) - (web/Android) Calculator: The time cost of your purchase
 - [Rain (demo)](https://github.com/dannyhand/rain) - (web) Simple geometry in a 2d canvas
 - [DJ Horn (demo)](https://github.com/dannyhand/djhorn) - (web/Android) Bwamp bwamp
+- [Awesome Solitaire (Clone)](https://github.com/dannyhand/AwesomeSolitaire) - (web/Android) Rebuild of an iPod game from 2010s
 
 Contact me: github@moist.biz
