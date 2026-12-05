@@ -7,6 +7,7 @@
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
 - [Slay the Spire Android Save Editor](https://github.com/dannyhand/slaythespire-android-saveeditor) - (web) Read, edit, and export all in your browser
+- [Album Art Getter](https://github.com/dannyhand/album-art-getter) - (web) Search music services for album art, and download it easily
 - [Cable Loss Calculator](https://github.com/dannyhand/cablelosscalculator) - (web/Android)
   - Calculator for coaxial cable insertion loss
   - vp value table with a cable cut length calculator
