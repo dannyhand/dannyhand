@@ -5,6 +5,7 @@
 ### Projects on GitHub
 
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
+- [Lettersphere](https://github.com/dannyhand/Lettersphere) - (web/Android) Crossword game where the words are swiped from a circle of letters.
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
 - [Slay the Spire Android Save Editor](https://github.com/dannyhand/slaythespire-android-saveeditor) - (web) Read, edit, and export all in your browser
 - [Album Art Getter](https://github.com/dannyhand/album-art-getter) - (web/desktop/Android) Search music services for album art, and download it easily
