@@ -4,7 +4,7 @@
 
 ### Projects on GitHub
 
-- [Lettersphere](https://github.com/dannyhand/Lettersphere) - (web/Android/desktop) Crossword game where the words are swiped from a circle of letters.
+- [Lettersphere](https://github.com/dannyhand/Lettersphere) - (web/Android/desktop) Crossword game where the words are swiped from a circle of letters. 60+ Themes and more.
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
 - [Slay the Spire Android Save Editor](https://github.com/dannyhand/slaythespire-android-saveeditor) - (web) Read, edit, and export all in your browser
