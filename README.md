@@ -18,5 +18,6 @@
 - [Rain (demo)](https://github.com/dannyhand/rain) - (web) Simple geometry in a 2d canvas
 - [DJ Horn (demo)](https://github.com/dannyhand/djhorn) - (web/Android) Bwamp bwamp
 - [Awesome Solitaire (Clone)](https://github.com/dannyhand/AwesomeSolitaire) - (web/Android) Rebuild of an iPod game from 2010s
-
+- [Retroid Duo WebView Updater](https://github.com/dannyhand/RetroidDuo-WebView-Updater) - (Retroid Pocket Duo) Scripts to update WebView
+  
 Contact me: github@moist.biz
