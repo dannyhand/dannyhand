@@ -13,7 +13,6 @@
 - [Atmospheric Solitaire](https://github.com/dannyhand/AtmosphericSolitaire) - (web) Solitaire for everyone!
   - 13 Solitaire Game Types, plus Variants!
   - 70+ Scenes and Themes from Lettersphere, with custom card designs for each!
-  - Also FOSS because why not!!
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
 - [Slay the Spire Android Save Editor](https://github.com/dannyhand/slaythespire-android-saveeditor) - (web) Read, edit, and export all in your browser
