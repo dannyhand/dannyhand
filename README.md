@@ -11,7 +11,7 @@
   - Code is heavily commented for your enjoyment!
   - Pull js, css, and svg code for your own project straight from the game's Theme Gallery!
   - Why did I make this FOSS What is wrong with me?? :)
-- [Atmospheric Solitaire](https://github.com/dannyhand/AtmosphericSolitaire) - (web) Solitaire for everyone!
+- [Atmospheric Solitaire](https://github.com/dannyhand/AtmosphericSolitaire) - (web/Android) Solitaire for everyone!
   - 13 Solitaire Game Types, plus Variants!
   - 90+ Scenes and Themes from Lettersphere, with custom card designs for each!
   - Runs in any popular web browser!
