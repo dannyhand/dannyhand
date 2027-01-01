@@ -5,7 +5,7 @@
 ### Projects on GitHub
 
 - [Lettersphere](https://github.com/dannyhand/Lettersphere) - (web/Android/desktop) Crossword game where the words are swiped from a circle of letters.
-  - 80+ Unique Themes, Pets to unlock and upgrade, 2000 Puzzles plus Daily Puzzles, Online Leaderboards, Cloud Saves, Controller Support, a full Dictionary, and more!
+  - 90+ Unique Themes, Pets to unlock and upgrade, 2000 Puzzles plus Daily Puzzles, Online Leaderboards, Cloud Saves, Controller Support, a full Dictionary, and more!
   - Art is 100% Code!
   - Runs in any popular web browser!
   - Code is heavily commented for your enjoyment!
@@ -13,7 +13,7 @@
   - Why did I make this FOSS What is wrong with me?? :)
 - [Atmospheric Solitaire](https://github.com/dannyhand/AtmosphericSolitaire) - (web) Solitaire for everyone!
   - 13 Solitaire Game Types, plus Variants!
-  - 80+ Scenes and Themes from Lettersphere, with custom card designs for each!
+  - 90+ Scenes and Themes from Lettersphere, with custom card designs for each!
   - Runs in any popular web browser!
 - [IPA Backup](https://github.com/dannyhand/ipa-backup) - (Android) Manage older iOS devices from Android
 - [Embiggen & Scape Text](https://github.com/dannyhand/embiggen) - (web/Android) Turn your phone into a billboard
